@@ -53,7 +53,7 @@
                     <td>{{i.priority}}</td>
                     <td>{{i.status}}</td>
                     <td>{{i.due_date}}</td>
-                    <td><a href='{% url "edit" i.id %}'>Edit</a> |<a href='{% url "delete" i.id %}'> Delete</a></td>
+                    <td><a href='{% url "edit" i.id %}'>Edit</a> |<a href='{% url "confirmation" i.id %}'> Delete</a></td>
                 </tr>
                 {% endfor %}
             </tbody>

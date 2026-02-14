@@ -6,5 +6,6 @@ urlpatterns = [
     path('create/',views.create_item,name='create'),
     path('edit/<int:id>',views.edit_item,name='edit'),
     path('delete/<int:id>',views.delete_item,name='delete'),
+    path('confirmation/<int:id>',views.confirmation,name='confirmation'),
 
 ]

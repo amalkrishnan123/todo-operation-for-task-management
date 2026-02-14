@@ -1,5 +1,6 @@
 from django.shortcuts import render,redirect
 from .forms import *
+from .models import Task
 
 # Create your views here.
 def home_page(request):
@@ -31,7 +32,10 @@ def edit_item(request,id):
         form=Create_Form(instance=obj)
     return render(request,'create.html',{'form':form})
 
-def delete_item(request,id):
-    item=Task.objects.get(id=id)
-    item.delete()
+def delete_item(request, id):
+    obj=Task.objects.get(id=id)
+    obj.delete()
     return redirect('home')
+def confirmation(request,id):
+    item=id
+    return render(request,'delete.html',{'item':item})
